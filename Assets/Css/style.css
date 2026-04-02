@@ -1,0 +1,41 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;
+    grid-template-rows: 100px 1fr 1fr 80px;
+    grid-template-areas: 
+        "header header header"
+        "sidebar content content"
+        "sidebar section article"
+        "footer footer footer ";
+        height:100vh;
+}
+.header {
+    grid-area: header;
+    background-color: darkcyan;
+}
+.sidebar {
+    grid-area: sidebar;
+    background-color: rgb(158, 192, 192);
+}
+.content {
+    grid-area: content;
+    background-color: rgb(20, 48, 48);
+}
+.section {
+    grid-area: section;
+    background-color: rgb(139, 139, 139);
+}
+.article {
+    grid-area: article;
+    background-color: rgb(188, 243, 243);
+}
+.footer {
+    grid-area: footer;
+    background-color: rgb(0, 255, 255);
+}
